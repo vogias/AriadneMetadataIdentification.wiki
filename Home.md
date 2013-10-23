@@ -18,3 +18,8 @@ Edit the following attribute in the configure.properties file:
 
 Using the first option one can have global identifier created using the hex representation of MD5 hash of the metadata content.
 Using the second option one can have global identifier created using the following scheme: global_id=dataprovider+general.identifier.entry
+
+Also choose whether there will be created global identifiers for LO, LOM or none at all.Using the following attributes located in the configure.properies file:
+* identification.xml.addGlobalLOIdentifier=true
+* identification.xml.addGlobalMetadataIdentifier=true
+These attributes can be true or false.
