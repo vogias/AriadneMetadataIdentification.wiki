@@ -30,4 +30,4 @@ These attributes can be true or false.
 ## Run it
 Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where AriadneGIdentification.jar is located and enter the following:
 
-> java -jar AriadneGIdentification.jar _input_folder __output_folder_
+> java -jar AriadneGIdentification.jar _inpuFolder _ _outputFolder_
