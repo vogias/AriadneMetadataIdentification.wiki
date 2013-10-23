@@ -57,4 +57,4 @@ With this approach the global id is created using the HEX representation of the 
 4. Get the HEX representation of the computed hash.
 5. _**GlobalLOID=catalogValue+providerName+stringHash**_ and/or _**GlobalLOMID=catalogValue+providerName+stringHash**_.
 
-When the global id is created then it is injected in the respective record as an additional general.identifier or metaMetadata.identifier element with all its LOM child(catalog,entry) elements.
+When the global id is created then it is injected in the respective record as an additional **general.identifier** or **metaMetadata.identifier** element with all its LOM child(catalog,entry) elements.
