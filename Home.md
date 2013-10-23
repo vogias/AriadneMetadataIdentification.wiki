@@ -49,6 +49,12 @@ As shown above there are two options of creating global identifiers.
 * Using the scheme:_**GlobalID=catalogValue+providerName+preExisting general.identifier.entry**_ element or _**metaMetadata.identifier.entry**_.
 
 * Using the hex representation of MD5 hash of the metadata content.
+With this approach the global id is created using the HEX representation of the MD5 hash function applied to the content of the metadata record.The steps followed are the following:
+
+1. Read the content of the metadata record.
+2. Store it temporarily to a string.
+3. Compute the MD5 Hash using the string above as input.
+4. Get the HEX representation of the computed hash.
 
 When the global id is created then it is injected in the respective record as an additional general.identifier or metaMetadata.identifier element with all its LOM child(catalog,entry) elements.
 
