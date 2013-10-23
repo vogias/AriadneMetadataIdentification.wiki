@@ -48,7 +48,7 @@ Depending on the operating system of your machine open cmd (for Windows) a bash 
 As shown above there are two options of creating global identifiers.
 * Using the scheme:_**GlobalID=catalogValue+providerName+preExisting general.identifier.entry**_ element or _**metaMetadata.identifier.entry**_.
 
-When the global id is created then it is injected in the respective record as an additional general.identifier or metaMetadata.identifier element with all its LOM child(catalog,entry) elements.
-
 * Using the hex representation of MD5 hash of the metadata content.
+
+When the global id is created then it is injected in the respective record as an additional general.identifier or metaMetadata.identifier element with all its LOM child(catalog,entry) elements.
 
