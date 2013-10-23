@@ -13,12 +13,13 @@ First you should download it from [here](https://pithos.okeanos.grnet.gr/public/
 * AriadneGIdentification_lib folder.
 * configure.properties file.
 
-Edit the following attribute in the configure.properties file:
+First choose whether there will be created LOM or LO global identifiers using the following attributes in the configure.properties file:
 * identification.xml.addGlobalLOIdentifier=true
 * identification.xml.addGlobalMetadataIdentifier=true
 
 These attributes can be true or false.
 
+Next 
 `identification.class` this attribute can have one of the following values:
 * org.ariadne.oai.utils.HashID
 * org.ariadne.oai.utils.HarvesterUtils
