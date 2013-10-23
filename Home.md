@@ -7,6 +7,6 @@ Ariadne Metadata Identification is a standalone java program exported from the A
 The latest jdk should be installed from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 ## How it works
 First you should download it from [here](https://pithos.okeanos.grnet.gr/public/Qsn5VhjwBmgiAqLIwKLZ94) . Unrar it to a convenient place in your system.The unrared package should contain the following files:
-1. AriadneGIdentification.jar.
-2. AriadneGIdentification_lib folder.
-3. configure.properties file.
+1. 1. AriadneGIdentification.jar.
+1. 2. AriadneGIdentification_lib folder.
+1. 3. configure.properties file.
