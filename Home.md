@@ -31,6 +31,8 @@ Using the second option one can have global identifier created using the followi
 
 **Third and last step** is to define the value of the catalog element by setting the following attribute in the configure.properties file:
 `identification.catalog.value`
+
+The value above will be used as the general.identifier.catalog and/or metaMetadata.identifier.catalog value.
 ***
 ## Run it
 Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where AriadneGIdentification.jar is located and enter the following:
