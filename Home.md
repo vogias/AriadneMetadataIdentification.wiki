@@ -5,7 +5,9 @@ Ariadne Metadata Identification is a standalone java program exported from the A
 ***
 ## Requirements
 The latest jdk should be installed from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-## How it works
+***
+
+## Configuration
 First you should download it from [here](https://pithos.okeanos.grnet.gr/public/Qsn5VhjwBmgiAqLIwKLZ94) . Unrar it to a convenient place in your system.The unrared package should contain the following files:
 * AriadneGIdentification.jar.
 * AriadneGIdentification_lib folder.
@@ -24,3 +26,9 @@ Also choose whether there will be created global identifiers for LO, LOM or none
 * identification.xml.addGlobalMetadataIdentifier=true
 
 These attributes can be true or false.
+***
+
+## Run it
+Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where AriadneGIdentification.jar is located and enter the following:
+
+> java -jar AriadneGIdentification.jar <input_folder> <output_folder>
