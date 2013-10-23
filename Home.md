@@ -3,4 +3,10 @@ Welcome to the AriadneMetadataIdentification wiki!
 ## What is it?
 Ariadne Metadata Identification is a standalone java program exported from the Ariadne Harvester Identification submodule.Its role is to create global LO and LOM identifiers for metadata records located at filesystem.The created global identifiers are injected in the respective xml file.
 ***
-
+## Requirements
+The latest jdk should be installed from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+## How it works
+First you should download it from [here](https://pithos.okeanos.grnet.gr/public/Qsn5VhjwBmgiAqLIwKLZ94) . Unrar it to a convenient place in your system.The unrared package should contain the following files:
+1. AriadneGIdentification.jar.
+2. AriadneGIdentification_lib folder.
+3. configure.properties file.
