@@ -46,6 +46,7 @@ Depending on the operating system of your machine open cmd (for Windows) a bash 
 ## Global Identifier Creation Options.
 
 As shown above there are two options of creating global identifiers.
-* Using pre-existing general.identifier.entry element or metaMetadata.identifier.entry together with data provider name and catalalog value defined in the properties file.
+* Using the scheme:_Global_ID=catalog_value+provider_name+pre-existing general.identifier.entry elemen_t or _metaMetadata.identifier.entry_.
 
-* Using the hex representation of MD5 hash of the metadata content
+* Using the hex representation of MD5 hash of the metadata content.
+
