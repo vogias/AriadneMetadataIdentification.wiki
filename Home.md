@@ -14,6 +14,11 @@ First you should download it from [here](https://pithos.okeanos.grnet.gr/public/
 * configure.properties file.
 
 Edit the following attribute in the configure.properties file:
+* identification.xml.addGlobalLOIdentifier=true
+* identification.xml.addGlobalMetadataIdentifier=true
+
+These attributes can be true or false.
+
 `identification.class` this attribute can have one of the following values:
 * org.ariadne.oai.utils.HashID
 * org.ariadne.oai.utils.HarvesterUtils
@@ -25,10 +30,7 @@ Using the second option one can have global identifier created using the followi
  >global_lom_id=dataprovider+metaMetadata.identifier.entry
 
 Also choose whether there will be created global identifiers for LO, LOM or none at all.Using the following attributes located in the configure.properies file:
-* identification.xml.addGlobalLOIdentifier=true
-* identification.xml.addGlobalMetadataIdentifier=true
 
-These attributes can be true or false.
 ***
 ## Run it
 Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where AriadneGIdentification.jar is located and enter the following:
