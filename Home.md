@@ -8,7 +8,7 @@ The latest jdk should be installed from [here](http://www.oracle.com/technetwork
 ***
 
 ## Configuration
-First you should download it from [here](https://pithos.okeanos.grnet.gr/public/Qsn5VhjwBmgiAqLIwKLZ94) . Unrar it to a convenient place in your system.The unrared package should contain the following files:
+First you should download it from [here](https://pithos.okeanos.grnet.gr/public/LKjJI9V50E9HtgxUJDqZQ64) . Unrar it to a convenient place in your system.The unrared package should contain the following files:
 * AriadneGIdentification.jar.
 * AriadneGIdentification_lib folder.
 * configure.properties file.
