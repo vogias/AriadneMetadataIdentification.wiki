@@ -10,3 +10,8 @@ First you should download it from [here](https://pithos.okeanos.grnet.gr/public/
 * AriadneGIdentification.jar.
 * AriadneGIdentification_lib folder.
 * configure.properties file.
+
+Edit the following attribute in the configure.properties file:
+`identification.class` this attribute can have one of the following values:
+* identification.class=org.ariadne.oai.utils.HashID
+* org.ariadne.oai.utils.HarvesterUtils
