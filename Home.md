@@ -19,8 +19,7 @@ First choose whether there will be created LOM or LO global identifiers using th
 
 These attributes can be true or false.
 
-Next 
-`identification.class` this attribute can have one of the following values:
+Next choose how these global identifiers will be created. There is the `identification.class` attribute which may have one of the following values:
 * org.ariadne.oai.utils.HashID
 * org.ariadne.oai.utils.HarvesterUtils
 
