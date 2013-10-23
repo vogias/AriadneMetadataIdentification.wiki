@@ -27,8 +27,7 @@ Also choose whether there will be created global identifiers for LO, LOM or none
 
 These attributes can be true or false.
 ***
-
 ## Run it
 Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where AriadneGIdentification.jar is located and enter the following:
 
-> java -jar AriadneGIdentification.jar <input_folder> <output_folder>
+> java -jar AriadneGIdentification.jar _input_folder __output_folder_
