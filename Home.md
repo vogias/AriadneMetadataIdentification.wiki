@@ -33,3 +33,4 @@ Depending on the operating system of your machine open cmd (for Windows) a bash 
 > java -jar AriadneGIdentification.jar _inpuFolder_  _outputFolder_
 
 **_Tip_**: For large numbers of XML files on the command above you should add the argument Xmx and define the maximum size of heap size that should be used by the java virtual machine like this:
+> java -Xmx4096m -jar AriadneGIdentification.jar _inpuFolder_  _outputFolder_
