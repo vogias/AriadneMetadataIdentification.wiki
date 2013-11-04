@@ -69,7 +69,7 @@ With this approach the global id is created using the HEX representation of the 
 
 1. Read the content of the metadata record.
 2. Store it temporarily to a string.
-3. Compute the MD5 Hash using the string above as input.
+3. Compute the Hash using the string above as input.
 4. Get the HEX representation of the computed hash.
 5. _**ΜetadataRecD=catalogValue+providerName+stringHash**_.
 
