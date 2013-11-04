@@ -23,7 +23,14 @@ These attributes can be true or false.
 * org.ariadne.oai.utils.HashID
 * org.ariadne.oai.utils.HarvesterUtils
 
-Using the first option one can have global identifier created using the hex representation of MD2,MD5,SHA-1,SHA-256,SHA-384,SHA-512 hashing algorithms of the metadata content.
+Using the first option one can have global identifier created using the hex representation of hashing algorithms of the metadata content. The algorithms supported are the following:
+* MD2
+* MD5
+* SHA-1
+* SHA-256
+* SHA-384
+* SHA-512
+
 Using the second option one can have global identifier created using the following scheme:
  > global_lo_id=dataprovider+general.identifier.entry
 
