@@ -8,7 +8,7 @@ The latest jdk should be installed from [here](http://www.oracle.com/technetwork
 ***
 
 ## Configuration
-First you should download it from [here](https://pithos.okeanos.grnet.gr/public/KEuvoJQ1nZzJrfUdli8HK3) . Unrar it to a convenient place in your system.The unrared package should contain the following files:
+First you should download it from [here](https://pithos.okeanos.grnet.gr/public/8ZsMxvFRtovVkDf3Im0B26) . Unrar it to a convenient place in your system.The unrared package should contain the following files:
 * AriadneGIdentification.jar.
 * AriadneGIdentification_lib folder.
 * configure.properties file.
@@ -23,16 +23,21 @@ These attributes can be true or false.
 * org.ariadne.oai.utils.HashID
 * org.ariadne.oai.utils.HarvesterUtils
 
-Using the first option one can have global identifier created using the hex representation of MD5 hash of the metadata content.
+Using the first option one can have global identifier created using the hex representation of MD2,MD5,SHA-1,SHA-256,SHA-384,SHA-512 hashing algorithms of the metadata content.
 Using the second option one can have global identifier created using the following scheme:
  > global_lo_id=dataprovider+general.identifier.entry
 
  >global_lom_id=dataprovider+metaMetadata.identifier.entry
 
-**Third and last step** is to define the value of the catalog element by setting the following attribute in the configure.properties file:
+**Third step** is to define the value of the catalog element by setting the following attribute in the configure.properties file:
 `identification.catalog.value`
 
 The value above will be used as the general.identifier.catalog and/or metaMetadata.identifier.catalog value.It is also one part of the newly created LO or LOM Global Identifier.
+
+**Last step** is the logging configuration:
+`log.file.path=path_to_folder_where_the_logs_will_be_saved`
+`log.file.name=log_file_name`
+
 ***
 ## Run it
 Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where AriadneGIdentification.jar is located and enter the following:
