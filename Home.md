@@ -35,6 +35,7 @@ Using the second option one can have global identifier created using the followi
 The value above will be used as the general.identifier.catalog and/or metaMetadata.identifier.catalog value.It is also one part of the newly created LO or LOM Global Identifier.
 
 **Last step** is the logging configuration:
+
 `log.file.path=path_to_folder_where_the_logs_will_be_saved`
 `log.file.name=log_file_name`
 
