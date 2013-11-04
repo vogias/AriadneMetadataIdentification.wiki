@@ -37,6 +37,7 @@ The value above will be used as the general.identifier.catalog and/or metaMetada
 **Last step** is the logging configuration:
 
 `log.file.path=path_to_folder_where_the_logs_will_be_saved`
+
 `log.file.name=log_file_name`
 
 ***
