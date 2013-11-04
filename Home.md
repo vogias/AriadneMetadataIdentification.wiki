@@ -29,6 +29,8 @@ Using the second option one can have global identifier created using the followi
 
  >global_lom_id=dataprovider+metaMetadata.identifier.entry
 
+If the you choose the program to create global LOM ID then the created global id will be used as the XML file name as well.
+
 **Third step** is to define the value of the catalog element by setting the following attribute in the configure.properties file:
 `identification.catalog.value`
 
