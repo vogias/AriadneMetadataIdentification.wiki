@@ -75,7 +75,7 @@ With this approach the global id is created using the HEX representation of the 
 
 *_This option is used only for creating distinct metadata identifiers and not learning object identifiers._
 
-As shown above the Global LO Identifier creation scheme is the same for both approaches.One thing we should mention is that there are times when there is no general.identifier at first place so as a fallback option we use the technical.location element value as the general.identifier.There also might be missing the metaMetadata.identifier element.For this case it is computed the hash of the XML content as a fallback option.
+As shown above the Global LO Identifier creation scheme is the same for both approaches.One thing we should mention is that there are times when there is no general.identifier at first place so as a fallback option we use the technical.location element value as the general.identifier.There also might be missing the metaMetadata.identifier element.For this case it is used the filename of the XML record as a fallback option.
 
 When the global id is created then it is injected in the respective record as an additional **general.identifier** or **metaMetadata.identifier** element with all its LOM child(catalog,entry) elements.
 
