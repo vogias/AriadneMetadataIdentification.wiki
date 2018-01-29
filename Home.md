@@ -22,6 +22,7 @@ These attributes can be true or false.
 **Second step** is to choose how these global identifiers will be created. There is the `identification.class` attribute which may have one of the following values:
 * org.ariadne.oai.utils.HashID
 * org.ariadne.oai.utils.HarvesterUtils
+* org.ariadne.oai.utils.PIDS
 
 Using the first option one can have global identifier created using the hex representation of hashing algorithms of the metadata content. The algorithms supported are the following:
 * MD2
@@ -53,10 +54,10 @@ The value above will be used as the general.identifier.catalog and/or metaMetada
 ## Run it
 Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where AriadneGIdentification.jar is located and enter the following:
 
-> java -jar AriadneGIdentification.jar _inpuFolder_  _outputFolder_
+> java -jar AriadneIdentification.jar _inpuFolder_  _outputFolder_
 
 **_Tip_**: For large numbers of XML files on the command above you should add the argument Xmx and define the maximum size of heap size that should be used by the java virtual machine like this:
-> java -Xmx4096m -jar AriadneGIdentification.jar _inpuFolder_  _outputFolder_
+> java -Xmx4096m -jar Ariadnedentification.jar _inpuFolder_  _outputFolder_
 ***
 
 ## Global Identifier Creation Options.
